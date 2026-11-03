@@ -1,201 +1,224 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shuvam Gautam – Digital Creator & Designer</title>
+<meta name="description" content="Shuvam Gautam is a digital creator and designer from Nepal. Graphic design, social content, simple websites and writing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#14173A; --paper:#F5F6FC; --card:#FFFFFF; --blue:#2B3BFF; --pink:#FF4F9A; --sun:#FFD23F; --muted:#585C85; --line:#D9DCF0;
-  --display:"Bricolage Grotesque","Arial Black",Impact,sans-serif; --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  --night:#0C0F2A; --indigo:#1B1F52; --dusk:#5A4A9B; --rose:#E88CAB; --peach:#FFC7A0;
+  --mist:#F4EFF7; --ink:#1A1B3A; --muted:#6C6A8C; --line:#1A1B3A1f;
+  --display:'Sora',system-ui,sans-serif; --body:'Manrope',system-ui,sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#F1F2FF;--paper:#0C0F2B;--card:#161A44;--muted:#A3A7D6;--line:#2A2F66}}
-:root[data-theme="dark"]{--ink:#F1F2FF;--paper:#0C0F2B;--card:#161A44;--muted:#A3A7D6;--line:#2A2F66}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--mist);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.7;overflow-x:hidden}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+:focus-visible{outline:2px solid var(--dusk);outline-offset:4px;border-radius:4px}
+.wrap{width:min(1040px,100% - 40px);margin-inline:auto}
 
-/* hero */
-.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;padding:clamp(1.5rem,4vw,3rem) clamp(1.25rem,5vw,4rem) 0}
-.top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-weight:600}
-.chip{background:#fff;color:#14173A;border-radius:999px;padding:.35rem .9rem;font-size:.9rem}
-.chip i{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:#1DB954;margin-right:.5rem}
-.name{font-family:var(--display);font-weight:800;line-height:.82;letter-spacing:-.045em;margin:clamp(3rem,10vw,7rem) 0 0;font-size:clamp(4.2rem,21vw,19rem);text-transform:lowercase}
-.name span{display:block;white-space:nowrap}
-.name .ch{display:inline-block;animation:drop .7s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--i)*45ms)}
-@keyframes drop{from{transform:translateY(-110%) rotate(-8deg);opacity:0}}
-.sticker{position:absolute;font-family:var(--display);font-weight:800;border-radius:999px;padding:.7rem 1.3rem;font-size:clamp(1rem,2.2vw,1.6rem);transform:rotate(var(--r));box-shadow:0 6px 0 rgba(0,0,0,.25)}
-.s1{--r:-9deg;background:var(--sun);color:#14173A;right:7%;top:26%}
-.s2{--r:6deg;background:var(--pink);color:#fff;right:22%;top:58%}
-.tag{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;padding:2rem 0 2.5rem}
-.tag p{margin:0;max-width:16ch;font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4.2vw,3.2rem);line-height:1.1;letter-spacing:-.03em}
-.swap{display:inline-block;background:var(--sun);color:#14173A;padding:0 .3em;border-radius:.3em;transform:rotate(-2deg)}
-.sticker{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
-.sticker:active{cursor:grabbing}
-.hint{position:absolute;left:clamp(1.25rem,5vw,4rem);top:6.2rem;font-weight:600;font-size:.9rem;opacity:.85}
-.tag a{background:var(--sun);color:#14173A;font-weight:600;text-decoration:none;padding:.9rem 1.6rem;border-radius:999px;transition:transform .15s}
-.tag a:hover{transform:rotate(-3deg) scale(1.05)}
+/* ---------- hero: dawn over the Himalaya ---------- */
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;flex-direction:column;overflow:hidden;
+  background:linear-gradient(180deg,#14173F 0%,#3B3282 34%,#B4679E 62%,#F6A98F 84%,#FFD3A8 100%)}
+.topbar{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:26px 0;font-size:.92rem}
+.topbar a{text-decoration:none}
+.topbar .name{font-family:var(--display);font-weight:600;letter-spacing:.01em}
+.topbar .links{display:flex;gap:26px;opacity:.9}
+.topbar .links a:hover{opacity:.6}
+.sun{position:absolute;left:50%;bottom:22%;width:min(46vw,380px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,0);
+  background:radial-gradient(circle,#FFF1D6 0 40%,#FFD3A8 62%,#FFB48F00 72%);animation:rise 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{transform:translate(-50%,60%);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+.hero-copy{position:relative;z-index:4;margin-block:auto;padding-bottom:14vh}
+.hero-copy .tag{font-size:.95rem;opacity:.85;margin-bottom:22px;display:flex;align-items:center;gap:10px}
+.hero-copy .tag i{width:8px;height:8px;border-radius:50%;background:#9DF0D2;box-shadow:0 0 0 5px #9DF0D230}
+h1{font-family:var(--display);font-weight:200;font-size:clamp(2.6rem,8.4vw,6.6rem);line-height:1.02;letter-spacing:-.045em;max-width:13ch}
+h1 b{font-weight:600}
+.hero-copy .btn{display:inline-block;margin-top:38px;padding:15px 30px;border-radius:99px;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;transition:transform .2s,background .2s}
+.hero-copy .btn:hover{transform:translateY(-3px);background:var(--peach)}
+.ridge{position:absolute;left:0;right:0;bottom:-1px;z-index:3;width:100%;height:auto;display:block}
+.ridge.back{z-index:2;bottom:4%}
 
-.marquee{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;font-family:var(--display);font-weight:800;font-size:clamp(1.3rem,3vw,2.2rem);padding:.8rem 0}
-.marquee div{display:inline-block;padding-left:100%;animation:scroll 28s linear infinite}
-@keyframes scroll{to{transform:translateX(-100%)}}
+/* ---------- sections ---------- */
+section{padding:120px 0}
+.label{font-size:.9rem;color:var(--muted);margin-bottom:18px}
+h2{font-family:var(--display);font-weight:300;font-size:clamp(2rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.04em;margin-bottom:30px}
+h2 b{font-weight:600}
+h3{font-family:var(--display);font-weight:600;font-size:1.15rem;letter-spacing:-.01em}
 
-section{padding:clamp(3.5rem,9vw,7rem) clamp(1.25rem,5vw,4rem)}
-h2{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,7vw,5.5rem);line-height:.95;letter-spacing:-.035em;margin:0 0 2.5rem}
-.wrap{max-width:1180px;margin:0 auto}
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:70px;align-items:start}
+.about p{color:#3b3b63}
+.about p+p{margin-top:18px}
+.about .big{font-family:var(--display);font-weight:300;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.35;letter-spacing:-.025em;color:var(--ink)}
+.skills{list-style:none;border-top:1px solid var(--line)}
+.skills li{padding:16px 0;border-bottom:1px solid var(--line);font-family:var(--display);font-weight:300;font-size:1.25rem;display:flex;justify-content:space-between}
+.skills li::after{content:"";width:8px;height:8px;margin-top:12px;border-radius:50%;background:var(--rose)}
+.skills li:nth-child(2)::after{background:var(--peach)}
+.skills li:nth-child(3)::after{background:var(--dusk)}
+.skills li:nth-child(4)::after{background:#8fe3c8}
 
-/* about */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
-.about p{margin:0 0 1.2rem;max-width:60ch}
-.about .big{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.2;letter-spacing:-.01em}
-.skills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
-.skills li{list-style:none;border:2px solid var(--ink);border-radius:999px;padding:.35rem 1rem;font-weight:600}
-.skills{padding:0}
+.services{display:grid;grid-template-columns:repeat(2,1fr);column-gap:70px}
+.svc{padding:28px 0;border-top:1px solid var(--line)}
+.svc p{margin-top:8px;color:var(--muted);max-width:40ch}
 
-/* work */
-.work{background:var(--card)}
-.proj{display:grid;grid-template-columns:1fr 1.1fr;border-radius:2rem;overflow:hidden;text-decoration:none;margin-bottom:1.5rem;color:#14173A;min-height:22rem;transition:transform .25s}
-.proj:hover{transform:translateY(-6px)}
-.proj .art{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:clamp(5rem,14vw,11rem);letter-spacing:-.06em;line-height:1}
-.proj .txt{padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
-.proj h3{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.5vw,3.6rem);line-height:1;letter-spacing:-.03em;margin:0 0 .8rem}
-.proj p{margin:0;max-width:44ch}
-.proj .go{font-weight:600;border-bottom:3px solid currentColor;align-self:flex-start}
-.p1{background:var(--sun)} .p1 .art{background:var(--pink);color:#fff}
-.p2{background:#B9F0D6} .p2 .art{background:var(--blue);color:#fff}
+/* work: rows, not cards */
+.work{background:var(--ink);color:#fff;border-radius:44px;margin:0 12px}
+.work .label{color:#ffffff90}
+.work h2{color:#fff}
+.rows{border-top:1px solid #ffffff2e}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px 30px;align-items:end;padding:38px 0;border-bottom:1px solid #ffffff2e;text-decoration:none;position:relative}
+.row h3{font-weight:200;font-size:clamp(2.4rem,7vw,5.2rem);line-height:1;letter-spacing:-.05em;transition:transform .35s cubic-bezier(.2,.7,.2,1),color .3s}
+.row h3 small{font-size:.5em;color:#ffffff70;margin-left:2px}
+.row p{grid-column:1;color:#ffffffa8;max-width:48ch;font-size:.98rem;margin-top:8px}
+.row .meta{grid-column:2;grid-row:1;text-align:right;font-size:.88rem;color:#ffffff90}
+.row .arrow{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff55;margin-top:10px;transition:background .25s,color .25s,transform .35s}
+.row:hover h3{transform:translateX(14px);color:var(--peach)}
+.row:hover .arrow{background:var(--peach);color:var(--ink);transform:rotate(-45deg);border-color:var(--peach)}
 
-/* services */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
-.tile{border-radius:1.5rem;padding:1.6rem;min-height:14rem;display:flex;flex-direction:column;justify-content:space-between;color:#14173A}
-.tile h3{font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;letter-spacing:-.03em;margin:0 0 .6rem}
-.tile p{margin:0}
-.tile b{font:800 3rem/1 var(--display);opacity:.35}
-.t1{background:var(--sun)}.t2{background:#B9F0D6}.t3{background:#FFB8D6}.t4{background:#C9CEFF}
-.t1,.t2,.t3,.t4{--ink:#14173A}
-/* process */
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:2rem;padding:0;margin:0;list-style:none}
-.steps li{counter-increment:s;border-top:4px solid var(--ink);padding-top:1rem}
-.steps li::before{content:counter(s);font:800 3.5rem/1 var(--display);color:var(--blue)}
-.steps h3{font-family:var(--display);font-weight:800;font-size:1.6rem;margin:.4rem 0}
-.steps p{margin:0;color:var(--muted)}
-/* toggle + message */
-.tog{font:600 .9rem var(--body);background:transparent;color:#fff;border:2px solid #fff;border-radius:999px;padding:.3rem .9rem;cursor:pointer}
-.msg{background:#14173A;color:#fff;border-radius:1.5rem;padding:clamp(1.2rem,3vw,2rem);margin-top:2.5rem;display:grid;gap:.8rem;max-width:44rem}
-.msg h3{font-family:var(--display);font-weight:800;font-size:1.8rem;margin:0}
-.msg label{font-weight:600;font-size:.95rem}
-.msg input,.msg textarea{width:100%;font:inherit;color:#14173A;background:#fff;border:0;border-radius:.8rem;padding:.7rem .9rem;margin-top:.3rem}
-.msg textarea{min-height:7rem;resize:vertical}
-.msg .row{display:flex;gap:.6rem;flex-wrap:wrap}
-.msg button{font:600 1rem var(--body);border:0;border-radius:999px;padding:.8rem 1.4rem;cursor:pointer;background:var(--sun);color:#14173A}
-.msg button.alt{background:#fff}
-.msg .ok{min-height:1.4rem;margin:0;color:var(--sun)}
-/* contact */
-.contact{background:var(--pink);color:#14173A}
-.links{display:flex;flex-direction:column}
-.links a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;text-decoration:none;border-top:3px solid #14173A;padding:1.1rem 0;font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,5vw,3.8rem);letter-spacing:-.03em;line-height:1.05;transition:padding .2s}
-.links a:last-child{border-bottom:3px solid #14173A}
-.links a:hover{padding-left:1.2rem;padding-right:1.2rem;background:#14173A;color:var(--pink)}
-.links small{font:600 1rem var(--body);letter-spacing:0;text-align:right;overflow-wrap:anywhere}
-.contact .note{margin:1.5rem 0 0;max-width:52ch}
-footer{padding:2rem clamp(1.25rem,5vw,4rem);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--muted);font-size:.95rem}
+/* process: vertical line */
+.flow{list-style:none;position:relative;margin-left:8px;padding-left:44px;border-left:1px solid var(--line)}
+.flow li{position:relative;padding-bottom:42px}
+.flow li:last-child{padding-bottom:0}
+.flow li::before{content:"";position:absolute;left:-52px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--mist);border:2px solid var(--dusk)}
+.flow li:nth-child(2)::before{border-color:var(--rose)}
+.flow li:nth-child(3)::before{border-color:#F29B86}
+.flow li:nth-child(4)::before{border-color:var(--peach);background:var(--peach)}
+.flow p{color:var(--muted);margin-top:4px}
 
-@media (max-width:760px){
-  .about,.proj{grid-template-columns:1fr}
-  .proj .art{min-height:12rem}
-  .s2{right:8%;top:48%} .s1{top:20%}
+/* contact: night */
+.contact{position:relative;background:var(--night);color:#fff;padding:130px 0 40px;overflow:hidden;margin-top:-44px;z-index:-1;padding-top:170px}
+.stars{position:absolute;inset:0;background-image:
+  radial-gradient(1.5px 1.5px at 12% 20%,#fff9 50%,transparent 51%),
+  radial-gradient(1px 1px at 28% 60%,#fff8 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 47% 28%,#fff9 50%,transparent 51%),
+  radial-gradient(1px 1px at 63% 74%,#fff7 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 78% 18%,#fff9 50%,transparent 51%),
+  radial-gradient(1px 1px at 90% 52%,#fff8 50%,transparent 51%),
+  radial-gradient(1px 1px at 8% 82%,#fff7 50%,transparent 51%);}
+.contact .wrap{position:relative}
+.contact h2{font-size:clamp(3rem,10vw,7.4rem);font-weight:200;letter-spacing:-.055em;line-height:.95}
+.socials{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 54px}
+.socials a{text-decoration:none;color:#ffffffc8;border-bottom:1px solid #ffffff44;padding-bottom:3px;transition:color .2s,border-color .2s}
+.socials a:hover{color:var(--peach);border-color:var(--peach)}
+.compose{max-width:620px}
+.compose h3{font-weight:300;font-size:1.5rem;margin-bottom:20px;letter-spacing:-.02em}
+.compose input,.compose textarea{width:100%;font:inherit;color:#fff;background:transparent;border:0;border-bottom:1px solid #ffffff44;padding:14px 2px;margin-bottom:14px;border-radius:0}
+.compose input::placeholder,.compose textarea::placeholder{color:#ffffff80}
+.compose input:focus,.compose textarea:focus{outline:0;border-color:var(--peach)}
+.compose textarea{min-height:100px;resize:vertical}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.btns button{font:inherit;font-weight:600;border-radius:99px;padding:13px 26px;cursor:pointer;border:1px solid #ffffff66;background:transparent;color:#fff;transition:background .2s,color .2s}
+.btns button.main{background:var(--peach);color:var(--ink);border-color:var(--peach)}
+.btns button:hover{background:#fff;color:var(--ink)}
+.msg{margin-top:14px;min-height:1.6em;font-size:.92rem;color:#ffffffb8}
+footer{position:relative;margin-top:100px;padding-top:24px;border-top:1px solid #ffffff22;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:.88rem;color:#ffffff90}
+
+@media (max-width:820px){
+  .about{grid-template-columns:1fr;gap:44px}
+  .services{grid-template-columns:1fr}
+  .topbar .links a:not(:last-child){display:none}
+  .work{border-radius:30px;margin:0 6px}
+  .row{grid-template-columns:1fr}
+  .row .meta{grid-column:1;grid-row:auto;text-align:left;order:-1}
+  section{padding:84px 0}
+  .sun{bottom:30%}
 }
 @media (prefers-reduced-motion:reduce){
-  .name .ch{animation:none} .marquee div{animation:none;padding-left:0} html{scroll-behavior:auto}
-  .proj,.tag a,.links a{transition:none}
+  html{scroll-behavior:auto}.sun{animation:none}*{transition:none!important}
 }
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="top">
-    <span>Shuvam Gautam <button class="tog" id="tog" type="button" aria-label="Switch light or dark theme">Light / dark</button></span>
-    <span class="chip"><i></i>Open to collaborations · <span id="clock">Nepal</span></span>
+<header class="hero" id="top">
+  <div class="wrap" style="position:relative;z-index:5;flex:1;display:flex;flex-direction:column">
+    <div class="topbar">
+      <a class="name" href="#top">Shuvam Gautam</a>
+      <nav class="links" aria-label="Sections">
+        <a href="#about">About</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="hero-copy">
+      <p class="tag"><i></i>Open to collaborations · Nepal</p>
+      <h1>I make things that make you <b>stop scrolling.</b></h1>
+      <a class="btn" href="#work">See what I've built</a>
+    </div>
   </div>
-  <h1 class="name" aria-label="Shuvam Gautam">
-    <span aria-hidden="true" data-t="shuvam"></span>
-    <span aria-hidden="true" data-t="gautam"></span>
-  </h1>
-  <div class="hint">Psst. Drag the stickers.</div>
-  <div class="sticker s1">designer</div>
-  <div class="sticker s2">creator</div>
-  <div class="tag">
-    <p>I make things that make you <span class="swap" id="swap">stop scrolling</span></p>
-    <a href="#work">See what I've built</a>
-  </div>
+  <div class="sun" aria-hidden="true"></div>
+  <svg class="ridge back" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 260V150L90 118L170 156L280 70L350 120L450 40L540 128L640 92L760 160L860 78L960 138L1070 60L1180 130L1290 98L1440 150V260Z" fill="#7C4C8F" opacity=".75"/>
+  </svg>
+  <svg class="ridge" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 220V130L120 150L230 96L330 142L470 70L580 140L700 110L820 160L940 100L1060 150L1190 88L1320 140L1440 112V220Z" fill="#1B1F52"/>
+  </svg>
 </header>
 
-<div class="marquee" aria-hidden="true"><div>Graphic design · Social content · AI tools · Blogging · Web projects · Graphic design · Social content · AI tools · Blogging · Web projects ·&nbsp;</div></div>
-
-<section id="about">
+<section id="about" style="padding-top:140px;background:linear-gradient(180deg,#1B1F52 0,var(--mist) 60px)">
   <div class="wrap about">
     <div>
-      <h2>Hi, I'm Shuvam.</h2>
+      <p class="label">About</p>
+      <h2>Hi, I'm <b>Shuvam.</b></h2>
       <p class="big">I design, write and build online. Some days it's a post, some days it's a whole website.</p>
+      <p style="margin-top:28px">I'm a digital creator and designer based in Nepal. I share creative work on Instagram and TikTok, write about tech and design on my own blog, and build small web projects that solve everyday problems.</p>
+      <p>I like ideas that start simple and get useful fast.</p>
     </div>
-    <div>
-      <p>I'm a digital creator and designer based in Nepal. I share creative work on Instagram and TikTok, write about tech and design on my own blog, and build small web projects that solve everyday problems.</p>
-      <p>I like ideas that start simple and get useful fast, like an AI helper that explains homework in plain language.</p>
-      <ul class="skills">
-        <li>Design</li><li>Content creation</li><li>Writing</li><li>Web projects</li><li>AI tools</li>
-      </ul>
+    <ul class="skills" style="margin-top:62px">
+      <li>Design</li><li>Content creation</li><li>Writing</li><li>Web projects</li>
+    </ul>
+  </div>
+</section>
+
+<section id="services" style="padding-top:20px">
+  <div class="wrap">
+    <p class="label">Services</p>
+    <h2>What we can <b>make together</b></h2>
+    <div class="services">
+      <article class="svc"><h3>Graphic design</h3><p>Posters, covers, banners and visuals with a clear idea behind them.</p></article>
+      <article class="svc"><h3>Social content</h3><p>Posts, reels and short videos made for Instagram and TikTok.</p></article>
+      <article class="svc"><h3>Simple websites</h3><p>Clean, fast pages for people, projects and small ideas.</p></article>
+      <article class="svc"><h3>Writing</h3><p>Articles and guides about tech and design in plain language.</p></article>
     </div>
   </div>
 </section>
 
-<section id="services">
+<section class="work" id="work">
   <div class="wrap">
-    <h2>What we can make together</h2>
-    <div class="grid">
-      <div class="tile t1"><div><h3>Graphic design</h3><p>Posters, covers, banners and visuals with a clear idea behind them.</p></div></div>
-      <div class="tile t2"><div><h3>Social content</h3><p>Posts, reels and short videos made for Instagram and TikTok.</p></div></div>
-      <div class="tile t3"><div><h3>Simple websites</h3><p>Clean, fast pages for people, projects and small ideas.</p></div></div>
-      <div class="tile t4"><div><h3>Writing</h3><p>Articles and guides about tech and design in plain language.</p></div></div>
+    <p class="label">Selected work</p>
+    <h2>Things I've <b>built</b></h2>
+    <div class="rows">
+      <!-- TODO: replace descriptions with what each project actually does -->
+      <a class="row" href="https://drop.shuvam-gautam.com.np/">
+        <h3>drop<small>.@</small></h3>
+        <span class="meta">drop.shuvam-gautam.com.np</span>
+        <p>A small project of mine. Open it and see what you can drop.</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="row" href="https://samay.shuvam-gautam.com.np/">
+        <h3>samay<small>.@</small></h3>
+        <span class="meta">samay.shuvam-gautam.com.np</span>
+        <p>Samay means "time" in Nepali. A project built around it.</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="row" href="https://hpa.com.np">
+        <h3>Helpar</h3>
+        <span class="meta">hpa.com.np</span>
+        <p>My personal blog. Articles, creative ideas and practical guides about tech and design.</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
     </div>
-  </div>
-</section>
-
-<section id="work" class="work">
-  <div class="wrap">
-    <h2>Things I've built</h2>
-    <a class="proj p1" href="https://ai.shuvam-gautam.com.np/" target="_blank" rel="noopener">
-      <div class="art" aria-hidden="true">AI</div>
-      <div class="txt">
-        <div>
-          <h3>AI Daju</h3>
-          <p>A friendly, local AI companion that answers questions, explains tricky homework topics, brainstorms ideas and chats any time.</p>
-        </div>
-        <span class="go">Open AI Daju</span>
-      </div>
-    </a>
-    <a class="proj p2" href="https://hpa.com.np" target="_blank" rel="noopener">
-      <div class="art" aria-hidden="true">Hp</div>
-      <div class="txt">
-        <div>
-          <h3>Helpar</h3>
-          <p>My personal blog. Articles, creative ideas and practical guides about tech and design.</p>
-        </div>
-        <span class="go">Read Helpar</span>
-      </div>
-    </a>
   </div>
 </section>
 
 <section id="process">
-  <div class="wrap">
-    <h2>How a project goes</h2>
-    <ol class="steps">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr 1.2fr;gap:70px" class="proc">
+    <div>
+      <p class="label">Process</p>
+      <h2>How a <b>project goes</b></h2>
+    </div>
+    <ol class="flow">
       <li><h3>Talk</h3><p>You tell me the idea, the goal and who it's for.</p></li>
       <li><h3>Sketch</h3><p>I send rough directions so we can pick one early.</p></li>
       <li><h3>Make</h3><p>I build it and share progress, so there are no surprises.</p></li>
@@ -204,69 +227,49 @@ footer{padding:2rem clamp(1.25rem,5vw,4rem);display:flex;justify-content:space-b
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section class="contact" id="contact">
+  <div class="stars" aria-hidden="true"></div>
   <div class="wrap">
+    <p class="label" style="color:#ffffff90">Contact</p>
     <h2>Say hello.</h2>
-    <nav class="links" aria-label="Social profiles">
-      <a href="https://www.instagram.com/shuvamgautamm" target="_blank" rel="noopener">Instagram <small>@shuvamgautamm</small></a>
-      <a href="https://www.tiktok.com/@shuvamgautammm" target="_blank" rel="noopener">TikTok <small>@shuvamgautammm</small></a>
-      <a href="https://www.facebook.com/shuvamgautam2066" target="_blank" rel="noopener">Facebook <small>shuvamgautam2066</small></a>
-    </nav>
-    <p class="note">For collaborations or questions, send a message on any of these.</p>
-    <div class="msg">
-      <h3>Write your message here</h3>
-      <label>Your name<input id="mn" autocomplete="name"></label>
-      <label>What would you like to make?<textarea id="mm"></textarea></label>
-      <div class="row">
-        <button type="button" id="ig">Copy and open Instagram</button>
-        <button type="button" class="alt" id="cp">Copy message</button>
-      </div>
-      <p class="ok" id="ok" role="status"></p>
+    <div class="socials">
+      <a href="https://www.instagram.com/shuvamgautamm" target="_blank" rel="noopener">Instagram @shuvamgautamm</a>
+      <a href="https://www.tiktok.com/@shuvamgautammm" target="_blank" rel="noopener">TikTok @shuvamgautammm</a>
+      <a href="https://www.facebook.com/shuvamgautam2066" target="_blank" rel="noopener">Facebook shuvamgautam2066</a>
     </div>
+    <form class="compose" id="form">
+      <h3>Write your message here</h3>
+      <input id="name" placeholder="Your name" autocomplete="name" aria-label="Your name">
+      <textarea id="idea" placeholder="What would you like to make?" aria-label="What would you like to make?"></textarea>
+      <div class="btns">
+        <button type="submit" class="main">Copy and open Instagram</button>
+        <button type="button" id="copy">Copy message</button>
+      </div>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+    <footer><span>© 2026 Shuvam Gautam</span><span>Made in Nepal</span></footer>
   </div>
 </section>
 
-<footer><span>© 2026 Shuvam Gautam</span><span>Made in Nepal</span></footer>
-
+<style>
+@media (max-width:820px){#process .wrap{grid-template-columns:1fr!important;gap:36px!important}}
+</style>
 <script>
-document.querySelectorAll('[data-t]').forEach(function(el,row){
-  el.textContent='';
-  el.dataset.t.split('').forEach(function(c,i){
-    var s=document.createElement('span');s.className='ch';s.textContent=c;
-    s.style.setProperty('--i',i+row*6);el.appendChild(s);
-  });
-});
-function tick(){
-  try{
-    document.getElementById('clock').textContent=new Date().toLocaleTimeString('en-US',{timeZone:'Asia/Kathmandu',hour:'2-digit',minute:'2-digit'})+' NPT';
-  }catch(e){}
-}
-tick();setInterval(tick,30000);
-(function(){
-  var w=['stop scrolling','hit follow','smile','share it','come back'],i=0,el=document.getElementById('swap');
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){i=(i+1)%w.length;el.textContent=w[i]},1800);
-  document.querySelectorAll('.sticker').forEach(function(s){
-    var x=0,y=0,sx,sy,drag=false;
-    s.addEventListener('pointerdown',function(e){drag=true;sx=e.clientX-x;sy=e.clientY-y;s.setPointerCapture(e.pointerId)});
-    s.addEventListener('pointermove',function(e){if(!drag)return;x=e.clientX-sx;y=e.clientY-sy;s.style.translate=x+'px '+y+'px'});
-    s.addEventListener('pointerup',function(){drag=false});
-    s.addEventListener('pointercancel',function(){drag=false});
-  });
-})();
-document.getElementById('tog').onclick=function(){
-  var r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-  r.dataset.theme=dark?'light':'dark';
+const msgEl=document.getElementById('msg');
+const text=()=>{
+  const n=document.getElementById('name').value.trim(),i=document.getElementById('idea').value.trim();
+  return `Hi Shuvam, I'm ${n||'(your name)'}. ${i||"I'd like to make something together."}`;
 };
-function text(){var n=document.getElementById('mn').value.trim(),m=document.getElementById('mm').value.trim();return m?('Hi Shuvam, I am '+(n||'someone who found your portfolio')+'. '+m):''}
-function copy(open){
-  var t=text(),ok=document.getElementById('ok');
-  if(!t){ok.textContent='Write a message first.';return}
-  function done(){ok.textContent=open?'Copied. Paste it into the Instagram chat.':'Copied to your clipboard.';if(open)window.open('https://ig.me/m/shuvamgautamm','_blank','noopener')}
-  try{navigator.clipboard.writeText(t).then(done,function(){ok.textContent='Could not copy. Select the text and copy it yourself.'})}
-  catch(e){ok.textContent='Could not copy. Select the text and copy it yourself.'}
-}
-document.getElementById('ig').onclick=function(){copy(true)};
-document.getElementById('cp').onclick=function(){copy(false)};
+const copy=async()=>{
+  try{await navigator.clipboard.writeText(text());msgEl.textContent='Message copied.';return true}
+  catch(e){msgEl.textContent='Could not copy. Select the text and copy it yourself.';return false}
+};
+document.getElementById('copy').onclick=copy;
+document.getElementById('form').onsubmit=async e=>{
+  e.preventDefault();
+  if(await copy()){msgEl.textContent='Message copied. Opening Instagram, paste it in a DM.';
+    window.open('https://www.instagram.com/shuvamgautamm','_blank','noopener')}
+};
 </script>
 </body>
 </html>
